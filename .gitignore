@@ -1,0 +1,8 @@
+# Block all compiled executable binaries
+*.exe
+*.out
+*.app
+
+# Block intermediate compiler object files
+*.o
+*.obj
